@@ -1,5 +1,7 @@
 # q36-353
 
+Created by **Dr. Ren Wu**, who publishes *The AI Forge* as **Dr. Jianxian Wu**.
+
 q36-353 is a PCA³ educational reference implementation for local Qwen3.6
 inference on Apple Silicon. This tree includes the q36 inference library, its
 Metal kernels, and the application. The executable is named `q36-local` and provides:
@@ -14,8 +16,16 @@ Metal kernels, and the application. The executable is named `q36-local` and prov
 The product is intentionally single-user and serial: one model, one sequence,
 and one active inference request.
 
-For the engineering philosophy behind the project, read Ren Wu’s
+For the engineering philosophy behind the project, read
 [PCA³ for the Agentic Era](PCA3_MANIFESTO.md).
+
+High-performance computing has long treated computation, data movement, and
+memory as one design problem. At HP Labs in 2009, Dr. Ren Wu, Bin Zhang, and
+Meichun Hsu applied that principle to large-scale k-means, overlapping data
+transfers with GPU computation to cluster a billion data points. q36-353 brings
+that approach to local AI inference on Apple Silicon, where the machine’s
+memory budget shapes how the engine runs the model.
+[*Clustering Billions of Data Points Using GPUs*](https://dl.acm.org/doi/10.1145/1531666.1531668)
 
 ## System requirements
 
@@ -55,29 +65,25 @@ resulting build.
 
 ## Acquire and assemble the matched model release
 
-Download the two GGUFs from the [pinned ggml-org revision](https://huggingface.co/ggml-org/Qwen3.6-35B-A3B-GGUF/tree/3d8df365c4f151fb00629e8d9f2a2b6a4f8b441a).
-The download is about 21 GB total. If the filesystem cannot clone the files
-when assembling the release, allow another 21 GB for the copies.
-
 ```sh
-mkdir -p model-artifacts
-base=https://huggingface.co/ggml-org/Qwen3.6-35B-A3B-GGUF/resolve/3d8df365c4f151fb00629e8d9f2a2b6a4f8b441a
-language=Qwen3.6-35B-A3B-Q4_K_M.gguf
-projector=mmproj-Qwen3.6-35B-A3B-Q8_0.gguf
-
-curl -fL -o "model-artifacts/$language.part" "$base/$language" &&
-  mv "model-artifacts/$language.part" "model-artifacts/$language" &&
-  curl -fL -o "model-artifacts/$projector.part" "$base/$projector" &&
-  mv "model-artifacts/$projector.part" "model-artifacts/$projector" &&
-  make release MODEL_ARTIFACT_DIRECTORY="$PWD/model-artifacts"
+make setup-model
 ```
 
-`make release` assembles `$PWD/q36-release` using the locally built archive,
-header, Metal source, manifest, and notices. It checks the sizes and SHA-256
-digests of both GGUFs before it creates a receipt for the installation and
-makes the release read-only. To use a different location, set `Q36_RELEASE`
-to a new absolute directory under an existing parent. For a copy on another
-machine, assemble the release there to generate a local receipt.
+The command downloads the two GGUFs from the [pinned ggml-org revision](https://huggingface.co/ggml-org/Qwen3.6-35B-A3B-GGUF/tree/3d8df365c4f151fb00629e8d9f2a2b6a4f8b441a)
+into `$PWD/model-artifacts`. The download is about 21 GB total. Rerun the same
+command after an interrupted download to resume it. If the filesystem cannot
+clone the files during assembly, allow another 21 GB for the copies.
+
+Setup verifies the sizes and SHA-256 hashes of both GGUFs and assembles a
+read-only release in `$PWD/q36-release` with a receipt for that installation.
+q36-353 reads the original GGUFs directly. To create a release at a different
+location, set `Q36_RELEASE` to a new absolute directory under an existing
+parent. On another Mac, run setup there to generate its local receipt.
+
+If you already have the two pinned files, use
+`make release MODEL_ARTIFACT_DIRECTORY=/absolute/path/to/model-files` to
+assemble the release from them. If verification fails, move the affected
+file out of the cache and rerun `make setup-model`.
 
 Run the model-backed fixtures and neutral HTTP acceptance:
 

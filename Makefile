@@ -11,7 +11,7 @@ LIB_FRAMEWORKS := -framework Foundation -framework Metal
 APP_FRAMEWORKS := $(LIB_FRAMEWORKS) -framework Network -framework ImageIO -framework CoreGraphics
 LIB_OBJECTS := $(addprefix build/,q36_gguf.o q36_sha256.o q36_release.o q36_sampler.o q36_engine.o q36_vision.o q36_api.o)
 
-.PHONY: all check verify-baseline release model-check acceptance package clean
+.PHONY: all check verify-baseline setup-model release model-check acceptance package clean
 .DELETE_ON_ERROR:
 
 all: build/q36-local
@@ -54,6 +54,10 @@ verify-baseline: build/q36-local
 	@printf '%s  %s\n' "$(header_sha256)" include/q36.h "$(repro_archive_sha256)" build/libq36.a \
 		"$(manifest_sha256)" release/q36-release-manifest.json "$(metal_sha256)" kernels/q36_decode.metal \
 		"$(executable_sha256)" build/q36-local | shasum -a 256 -c -
+
+setup-model: MODEL_ARTIFACT_DIRECTORY ?= $(CURDIR)/model-artifacts
+setup-model: build/libq36.a build/q36-trust-release
+	sh tools/setup-model.sh "$(MODEL_ARTIFACT_DIRECTORY)" "$(Q36_RELEASE)"
 
 release: build/libq36.a build/q36-trust-release
 	sh tools/build-static-release.sh "$(MODEL_ARTIFACT_DIRECTORY)" "$(Q36_RELEASE)"

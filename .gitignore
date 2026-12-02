@@ -4,6 +4,7 @@
 /model-artifacts/
 *.gguf
 *.gguf.part
+.q36-model-download.lock
 .q36-trust-receipt*
 .DS_Store
 ._*
