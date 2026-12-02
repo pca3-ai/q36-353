@@ -1,0 +1,34 @@
+{
+  "format": "q36-matched-release-v1",
+  "library_build_id": "q36-inference-library-v1-2026-09-24-r9",
+  "abi_policy": "matched-release-only-no-cross-release-compatibility",
+  "language": {
+    "file": "Qwen3.6-35B-A3B-Q4_K_M.gguf",
+    "bytes": 20419565568,
+    "sha256": "671e47e0ec53c665d048b98c3ecbfd5236b5ca9c3e02ed19fc8f81f7b85140c7",
+    "artifact_revision": "3d8df365c4f151fb00629e8d9f2a2b6a4f8b441a",
+    "source_model_revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+    "tensor_count": 733,
+    "token_count": 248320
+  },
+  "projector": {
+    "file": "mmproj-Qwen3.6-35B-A3B-Q8_0.gguf",
+    "bytes": 614194304,
+    "sha256": "904cbf8c8e876220066ab3bf676c7efa40f3da372276fdaf8b01d2fb2a37a51d",
+    "tensor_count": 334,
+    "quantization": "Q8_0"
+  },
+  "metal": {
+    "file": "q36_decode.metal",
+    "bytes": 88218,
+    "sha256": "7a1c7914991e44647cdd3b1e1f7636906ef1fb0d9c15fd2aa76b121bbb0041ce",
+    "loading": "MTLDevice.newLibraryWithSource",
+    "compiler_options": "default"
+  },
+  "platform": {
+    "os": "macOS",
+    "frameworks": ["Metal", "Foundation", "Mach"],
+    "required_capabilities": ["Metal 4", "argument buffers", "shared storage"]
+  },
+  "notices": ["LICENSES/Apache-2.0.txt", "LICENSES/llama.cpp-MIT.txt", "THIRD_PARTY_NOTICES.md"]
+}

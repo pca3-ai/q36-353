@@ -1,0 +1,13 @@
+/build/
+/dist/
+/q36-release/
+/model-artifacts/
+*.gguf
+*.gguf.part
+.q36-trust-receipt*
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.env
+
