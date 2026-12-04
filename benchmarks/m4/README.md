@@ -1,6 +1,6 @@
 # 16 GiB Apple M4 benchmark
 
-This end-to-end benchmark compares q36-353 r9 and llama.cpp on the same Mac.
+This end-to-end benchmark compares pca3-q36-353 r9 and llama.cpp on the same Mac.
 It measures time to first visible text, client-observed decode rate, response
 completion, and host swap activity across a fixed three-turn conversation.
 
@@ -13,7 +13,7 @@ same pinned Q4_K_M model and Q8_0 projector and reported an effective
 used automatic device placement and its automatic model load mode. Both
 completed all three turns. [Pinned artifact manifest](../../release/q36-release-manifest.json) · [llama.cpp v1.1.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0)
 
-| Measure | q36-353 r9 | llama.cpp v1.1.0 |
+| Measure | pca3-q36-353 r9 | llama.cpp v1.1.0 |
 | --- | ---: | ---: |
 | Server ready (s) | 1.84 | 57.44 |
 | Turn 1 first visible text (s) | 7.01 | 33.37 |
@@ -38,7 +38,7 @@ repeatability to subsequent runs.
 Use a 16 GiB M4 on AC power, Apple Command Line Tools with a macOS 26 SDK,
 Git, CMake, and Python 3. Run each server separately on the benchmark host.
 Close other inference workloads and let the host settle after compilation.
-Start from the q36-353 repository root after [assembling the pinned model release](../../README.md#acquire-and-assemble-the-matched-model-release).
+Start from the pca3-q36-353 repository root after [assembling the pinned model release](../../README.md#acquire-and-assemble-the-matched-model-release).
 Use the same release directory for both engines. When preparing a release on
 another Mac, assemble it on the benchmark host to generate its local receipt.
 

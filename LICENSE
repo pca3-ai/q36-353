@@ -1,0 +1,95 @@
+q36-353 Educational Source License
+
+Copyright © 2026 PCA3 Press LLC. All rights reserved except as expressly granted.
+
+1. Scope
+
+"Licensor" means PCA3 Press LLC. "Software" means the original q36-353
+material that Licensor makes available under this license, including the
+q36 inference library, the q36-local application, and covered documentation,
+build files, tests, and tooling. Third-party material is governed by Section 4.
+
+2. Permission for study, teaching, and evaluation
+
+Subject to this license, Licensor grants you a worldwide, royalty-free,
+nonexclusive, nontransferable license to view, download, copy, study, build,
+run, and modify the Software solely for:
+
+(a) your own non-commercial personal education;
+
+(b) non-commercial classroom or academic instruction, provided each
+    instructor and student obtains their copy directly from Licensor's
+    official distribution channel; or
+
+(c) independent non-commercial evaluation of the Software, including
+    performance benchmarking.
+
+You may build and run modified copies for these purposes. Keep full copies,
+builds, and modifications under your private control or, for instruction
+under Section 2(b), under the institution's restricted academic control.
+Retain the copyright and license notices in those copies.
+
+You may publish the results of evaluation under Section 2(c). You may also
+publish brief source-code excerpts reasonably necessary for commentary,
+review, or citation, with attribution to Licensor.
+
+Licensor welcomes comments, bug reports, and suggestions. By voluntarily
+submitting that feedback, you grant Licensor a nonexclusive, perpetual,
+irrevocable, worldwide, royalty-free license to use it. This grant excludes
+source-code patches and other code contributions, which require separate
+agreement. Licensor has no obligation to review, respond to, or use feedback
+or contributions.
+
+3. Restrictions
+
+(a) Commercial use is prohibited. This includes use in a business, in paid
+    work or services, or in the development, testing, benchmarking, or
+    operation of a commercial product or service, whether for direct or
+    indirect commercial benefit. Section 2(b) permits ordinary tuition and
+    ordinary instructor compensation for otherwise qualifying instruction.
+    Paid corporate training and consulting remain prohibited. For separate
+    commercial licensing, email pca3press@gmail.com.
+
+(b) Except as permitted for brief excerpts under Section 2 and for use
+    through GitHub under Section 4, you may not redistribute, publish,
+    share, sell, transfer, or sublicense the Software or a modified
+    version, in source or binary form. You may not make the Software
+    available for others to use as a hosted service.
+
+(c) Licensor reserves all rights it does not expressly grant. This
+    license grants no patent or trademark rights and no permission to
+    imply sponsorship or endorsement by Licensor or PCA3.ai.
+
+4. Third-party terms, hosting terms, and legal rights
+
+The pinned Qwen-derived language model and vision projector GGUF files are
+provided under Apache License 2.0. Those files and other third-party
+material retain their respective licenses as identified in the accompanying
+Third-Party Notices. The terms of this license apply to the Software defined
+in Section 1. Permissions granted separately under third-party licenses
+remain available under those licenses.
+
+If Licensor makes the Software available in a public GitHub repository, the
+applicable GitHub terms govern the rights granted by those terms, including
+viewing and forking within GitHub. A fork does not confer additional rights
+under this license to use the Software commercially or redistribute it.
+Nothing in this license limits rights you have independently under
+applicable law.
+
+5. Termination
+
+Your rights under this license end automatically if you breach its terms.
+You must then stop using the Software under this license and delete copies
+in your control, including builds and modified versions, except where
+applicable law requires retention or independently authorizes you to keep
+them.
+
+6. No warranty or support
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+LICENSOR HAS NO OBLIGATION TO PROVIDE SUPPORT, MAINTENANCE, OR UPDATES. TO
+THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR IS NOT LIABLE FOR
+DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE OR
+INABILITY TO BE USED. THIS SECTION SURVIVES TERMINATION.

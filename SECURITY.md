@@ -2,12 +2,13 @@
 
 ## Reporting
 
-Use GitHub private vulnerability reporting. Open the repository's
-**Security and quality** tab and select **Report a vulnerability**. Keep
-vulnerability details out of public issues.
+Open the repository's **Security and quality** tab and select **Report a
+vulnerability** to send the maintainers a private report. If the button is
+unavailable, open an issue asking for a private contact and share technical
+details only through that private channel.
 [GitHub's private reporting instructions](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)
 
-q36-353 is provided as-is for education.
+pca3-q36-353 is provided as-is for education.
 
 ## Deployment boundary
 

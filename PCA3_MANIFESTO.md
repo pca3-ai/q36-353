@@ -26,4 +26,4 @@ Coding agents change what we can afford to build. They can write and revise impl
 - **Architecture-Aware.** Shape the algorithm, representation, layout, and scheduling around how the machine computes and moves data. Use abstractions that earn their keep.
 - **AI-Aligned.** Direct computation toward useful intelligence. Spend more where it produces a better verified result in search, learning, reasoning, or decisions. Cut work that adds little to that result.
 
-q36-353 puts this approach to work on Apple Silicon. Its bounded expert cache lets it run the pinned 20.4 GB Qwen3.6 model on an M4 with 16 GiB of unified memory. The source shows how the design fits the machine, and the benchmark lets readers measure the result for themselves. [M4 benchmark](benchmarks/m4/README.md)
+pca3-q36-353 puts this approach to work on Apple Silicon. Its bounded expert cache lets it run the pinned 20.4 GB Qwen3.6 model on an M4 with 16 GiB of unified memory. The source shows how the design fits the machine, and the benchmark lets readers measure the result for themselves. [M4 benchmark](benchmarks/m4/README.md)

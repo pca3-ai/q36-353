@@ -1,8 +1,8 @@
-# q36-353
+# pca3-q36-353
 
 Created by **Dr. Ren Wu**, who publishes *The AI Forge* as **Dr. Jianxian Wu**.
 
-q36-353 is a PCA³ educational reference implementation for local Qwen3.6
+pca3-q36-353 is a PCA³ educational reference implementation for local Qwen3.6
 inference on Apple Silicon. This tree includes the q36 inference library, its
 Metal kernels, and the application. The executable is named `q36-local` and provides:
 
@@ -22,8 +22,8 @@ For the engineering philosophy behind the project, read
 High-performance computing has long treated computation, data movement, and
 memory as one design problem. At HP Labs in 2009, Dr. Ren Wu, Bin Zhang, and
 Meichun Hsu applied that principle to large-scale k-means, overlapping data
-transfers with GPU computation to cluster a billion data points. q36-353 brings
-that approach to local AI inference on Apple Silicon, where the machine’s
+transfers with GPU computation to cluster a billion data points. pca3-q36-353
+brings that approach to local AI inference on Apple Silicon, where the machine’s
 memory budget shapes how the engine runs the model.
 [*Clustering Billions of Data Points Using GPUs*](https://dl.acm.org/doi/10.1145/1531666.1531668)
 
@@ -76,9 +76,9 @@ clone the files during assembly, allow another 21 GB for the copies.
 
 Setup verifies the sizes and SHA-256 hashes of both GGUFs and assembles a
 read-only release in `$PWD/q36-release` with a receipt for that installation.
-q36-353 reads the original GGUFs directly. To create a release at a different
-location, set `Q36_RELEASE` to a new absolute directory under an existing
-parent. On another Mac, run setup there to generate its local receipt.
+pca3-q36-353 reads the original GGUFs directly. To create a release at a
+different location, set `Q36_RELEASE` to a new absolute directory under an
+existing parent. On another Mac, run setup there to generate its local receipt.
 
 If you already have the two pinned files, use
 `make release MODEL_ARTIFACT_DIRECTORY=/absolute/path/to/model-files` to
@@ -191,11 +191,17 @@ q36-local-package/
 - Higher memory budgets depend on current host headroom and can cause macOS
   compression or swap.
 
-## Security and notices
+## License and security
 
-Read the [security policy](SECURITY.md) before deploying the server and the
-[matched-release third-party notices](THIRD_PARTY_NOTICES.md) before
-redistributing a binary or matched release.
+PCA3 Press LLC publishes the original project software under the
+**q36-353 Educational Source License**. It permits private builds and
+modifications for personal non-commercial study, qualifying teaching, and
+independent non-commercial evaluation. You may publish benchmark results.
+Commercial use requires separate permission. The full terms cover
+redistribution, excerpts, and GitHub forks. [Project license](LICENSE)
 
-Project software licensing is pending. The model artifacts and third-party
-components have their own terms.
+The pinned Qwen model files and the llama.cpp components retain their
+respective licenses. [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+For deployment guidance and private vulnerability reporting, see the
+[security policy](SECURITY.md).
