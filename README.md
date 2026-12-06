@@ -209,5 +209,8 @@ redistribution, excerpts, and GitHub forks. [Project license](LICENSE)
 The pinned Qwen model files and the llama.cpp components retain their
 respective licenses. [Third-party notices](THIRD_PARTY_NOTICES.md)
 
+For bug reports, suggestions, and code contributions, see the
+[contribution guide](CONTRIBUTING.md).
+
 For deployment guidance and private vulnerability reporting, see the
 [security policy](SECURITY.md).

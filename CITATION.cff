@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software in your work, please cite it using the metadata below."
+type: software
+title: "pca3-q36-353"
+authors:
+  - given-names: Ren
+    family-names: Wu
+url: "https://github.com/pca3-ai/q36-353"
