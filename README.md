@@ -1,5 +1,11 @@
 # pca3-q36-353
 
+**q36-353 ran the pinned 20.4 GB Qwen3.6 model on an M4 Mac mini with
+16 GiB of unified memory.** A bounded expert cache controls how much of the
+model needs to be in memory at once. The published three-turn pilot used
+an 8 GB engine memory budget and recorded zero system-wide swapout writes.
+[M4 benchmark and reproduction steps](benchmarks/m4/README.md)
+
 Created by **Dr. Ren Wu**, who publishes *The AI Forge* as **Dr. Jianxian Wu**.
 
 pca3-q36-353 is a PCA³ educational reference implementation for local Qwen3.6
